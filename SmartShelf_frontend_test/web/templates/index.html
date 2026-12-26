@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SmartShelf — Just shop. We’ll do the math.</title>
+<meta name="theme-color" content="#100507">
+<link rel="stylesheet" href="/static/css/landing.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <span class="wordmark">SmartShelf</span>
+  <span class="status"><i></i>Shelf online</span>
+</header>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="stage">
+      <div class="layer ridge" data-depth="10"></div>
+      <div class="hero-copy">
+        <h1 class="title" aria-label="SmartShelf">SmartShelf</h1>
+        <span class="rule"></span>
+        <p class="tagline">Just shop. We’ll do the math.</p>
+        <p class="intro">Intelligent retail powered by computer vision and data science.</p>
+        <div class="actions">
+          <a class="btn primary" href="/shop" data-curtain>Start Shopping</a>
+          <a class="btn ghost" id="admin-link" href="/admin">Admin Portal</a>
+        </div>
+      </div>
+      <div class="layer front" data-depth="22"><div class="front-art"></div><div class="front-fill"></div></div>
+    </div>
+  </section>
+
+  <section class="experience">
+    <h2>Take what you want.<br>The shelf keeps count.</h2>
+    <div class="steps">
+      <p>Lift a product from the shelf and it appears on your bill.</p>
+      <p>Change your mind and put it back. The bill corrects itself.</p>
+      <p>Check out from your phone and keep a digital receipt.</p>
+    </div>
+  </section>
+
+  <section class="shelf" id="shelf">
+    <div class="stage">
+      <h2>Four products. One camera.<br>Every rupee accounted for.</h2>
+      <div class="cards">
+        <div class="card"><div class="face back"><span>S</span></div><div class="face front-face"><small>Beverage</small><b>Diet Coke</b><em>₹50</em></div></div>
+        <div class="card"><div class="face back"><span>S</span></div><div class="face front-face"><small>Instant noodles</small><b>Maggi</b><em>₹15</em></div></div>
+        <div class="card"><div class="face back"><span>S</span></div><div class="face front-face"><small>Chocolate wafer</small><b>KitKat</b><em>₹30</em></div></div>
+        <div class="card"><div class="face back"><span>S</span></div><div class="face front-face"><small>Cookies</small><b>Oreo</b><em>₹10</em></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="finale">
+    <p class="big">Just shop.<br>We’ll do the math.</p>
+    <a class="btn primary" href="/shop" data-curtain>Start Shopping</a>
+  </section>
+</main>
+
+<div class="curtain" aria-hidden="true"></div>
+<script src="/static/js/landing.js"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Dashboard | SmartShelf</title>
+    <link rel="stylesheet" href="/static/css/admin.css">
+    <script src="/static/js/admin.js" defer></script>
+</head>
+<body>
+
+<header>
+    <a class="brand" href="/">SmartShelf</a>
+    <span id="status">Connecting...</span>
+    <a href="/shop">Customer view ↗</a>
+</header>
+
+<main>
+    <p class="eyebrow">SMARTSHELF / RETAIL INTELLIGENCE</p>
+    <h1>Store overview.</h1>
+    <p class="subtitle">Real-time inventory and sales intelligence.</p>
+
+    <div class="metrics">
+        <article>
+            <p>Total revenue</p>
+            <strong id="revenue">—</strong>
+        </article>
+        <article>
+            <p>Transactions</p>
+            <strong id="transactions">—</strong>
+        </article>
+        <article>
+            <p>Units sold</p>
+            <strong id="units">—</strong>
+        </article>
+        <article>
+            <p>Average bill</p>
+            <strong id="average">—</strong>
+        </article>
+        <article>
+            <p>Remaining stock</p>
+            <strong id="stock">—</strong>
+        </article>
+        <article>
+            <p>Best-selling product</p>
+            <strong id="bestseller">—</strong>
+        </article>
+    </div>
+
+    <div class="charts">
+        <section class="panel">
+            <p class="eyebrow">01 / SALES PERFORMANCE</p>
+            <h2>Units sold by product</h2>
+            <div id="sales-chart"></div>
+        </section>
+
+        <section class="panel">
+            <p class="eyebrow">02 / REVENUE ANALYSIS</p>
+            <h2>Revenue by product</h2>
+            <div id="revenue-chart"></div>
+        </section>
+    </div>
+
+    <section class="panel">
+        <p class="eyebrow">03 / INVENTORY MANAGEMENT</p>
+        <h2>Current inventory</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Unit price</th>
+                        <th>Available stock</th>
+                        <th>Display capacity</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="inventory"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="panel">
+        <p class="eyebrow">04 / TRANSACTION RECORDS</p>
+        <h2>Transaction history</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Bill ID</th>
+                        <th>Date and time</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="history"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="panel">
+        <p class="eyebrow">05 / MARKET BASKET ANALYSIS</p>
+        <h2>Shopping patterns.</h2>
+
+        <p class="subtitle">
+            Discover frequently purchased product combinations
+            using the Apriori algorithm.
+        </p>
+
+        <div class="metrics">
+            <article>
+                <p>Baskets analyzed</p>
+                <strong id="basket-count">0</strong>
+            </article>
+            <article>
+                <p>Frequent combinations</p>
+                <strong id="itemset-count">0</strong>
+            </article>
+            <article>
+                <p>Association rules shown</p>
+                <strong id="rule-count">0</strong>
+            </article>
+        </div>
+
+        <h2>Frequently purchased together</h2>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Product combination</th>
+                        <th>Support</th>
+                    </tr>
+                </thead>
+                <tbody id="frequent-itemsets"></tbody>
+            </table>
+        </div>
+
+        <h2>Association rules</h2>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>If purchased</th>
+                        <th>Also purchased</th>
+                        <th>Support</th>
+                        <th>Confidence</th>
+                        <th>Lift</th>
+                    </tr>
+                </thead>
+                <tbody id="association-rules"></tbody>
+            </table>
+        </div>
+
+        <p class="subtitle" id="basket-note">
+            Analyzing transactions...
+        </p>
+
+        <p class="eyebrow">
+            MINIMUM SUPPORT: 30% |
+            MINIMUM CONFIDENCE: 60%
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    SMARTSHELF — POWERED BY COMPUTER VISION & DATA SCIENCE
+</footer>
+
+</body>
+</html>

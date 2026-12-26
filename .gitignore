@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+._*
+
+# Sensitive configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Runtime files
+live_state.json
+checkout_request.json
+*.tmp
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Generated outputs
+runs/
+outputs/
+
+# Large test videos
+*.mp4
+*.mov
+
+# Backup files
+*_backup.*
+*_working.*
+
+# Private training data
+SmartShelf/dataset/
+*.zip
+train_batch*.jpg
+val_batch*.jpg
+labels.jpg

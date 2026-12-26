@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Your Shopping Bag | SmartShelf</title>
+    <link rel="stylesheet" href="/static/css/shop.css">
+    <script src="/static/js/shop.js" defer></script>
+</head>
+<body>
+
+<header>
+    <a class="brand" href="/">SmartShelf</a>
+    <span class="status">● Preview mode</span>
+    <a class="home" href="/">Back to home ↗</a>
+</header>
+
+<main>
+    <section class="heading">
+        <p class="eyebrow">01 / THE SHOPPING EXPERIENCE</p>
+        <h1>Your shopping bag.</h1>
+        <p class="tagline">Just shop. We'll do the math.</p>
+    </section>
+
+    <div class="shopping-layout">
+
+        <section>
+            <div class="section-heading">
+                <h2>Explore the shelf</h2>
+                <span>04 PRODUCTS</span>
+            </div>
+
+            <div id="products" class="products"></div>
+        </section>
+
+        <aside class="summary">
+            <p class="eyebrow">YOUR ORDER</p>
+            <h2>Order summary</h2>
+
+            <div id="cart-items" aria-live="polite">
+                <p class="empty">Your shopping bag is empty.</p>
+            </div>
+
+            <div class="total-row">
+                <span>Total items</span>
+                <span id="item-count">0</span>
+            </div>
+
+            <div class="total">
+                <p class="eyebrow">TOTAL AMOUNT</p>
+                <strong id="bill-total">₹0.00</strong>
+            </div>
+
+            <button id="checkout" disabled>
+                Proceed to checkout ↗
+            </button>
+
+            <p class="note">
+                Live product detection will be connected soon.
+            </p>
+        </aside>
+
+    </div>
+
+    <section id="receipt" class="digital-receipt" hidden>
+        <p class="eyebrow">02 / DIGITAL RECEIPT</p>
+        <h2>Thank you for shopping.</h2>
+        <p class="receipt-success">✓ Checkout successful</p>
+
+        <p>Bill ID: <strong id="receipt-id"></strong></p>
+        <p id="receipt-date"></p>
+
+        <div id="receipt-items"></div>
+
+        <div class="receipt-total">
+            <span>Grand total</span>
+            <strong id="receipt-total"></strong>
+        </div>
+
+        <p>Transaction recorded successfully.</p>
+        <p>Just shop. We'll do the math.</p>
+
+        <button onclick="window.print()">Print receipt</button>
+    </section>
+
+</main>
+
+<footer>
+    SMARTSHELF — POWERED BY COMPUTER VISION & DATA SCIENCE
+</footer>
+
+</body>
+</html>
